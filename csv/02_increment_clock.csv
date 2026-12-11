@@ -1,0 +1,9 @@
+increment_regime,clock_bucket,games,moves,mean_cpl,median_cpl,p90_cpl,blunder_rate_pct,severe_blunder_pct,avg_think_sec,median_think_sec,avg_move_num,avg_rem_clock_pct,avg_eff_clock_pct
+No Increment (+0),<10% Clock,266,2532,84.23,5.0,220.9,13.51,7.15,16.72,5.0,51.03,0.04,0.04
+No Increment (+0),10-25% Clock,516,4179,71.69,8.0,185.0,12.16,6.22,30.5,14.0,42.02,0.18,0.18
+No Increment (+0),25-50% Clock,1391,13794,72.62,12.0,198.0,13.09,6.33,38.54,20.0,35.72,0.4,0.4
+No Increment (+0),50%+ Clock,5801,267703,55.5,14.0,149.0,9.94,3.89,17.5,8.0,14.68,0.88,0.88
+With Increment (+sec),<10% Clock,285,3698,61.35,11.0,177.0,12.2,4.98,19.5,1.0,39.62,0.05,0.16
+With Increment (+sec),10-25% Clock,457,3978,57.92,8.0,154.0,10.38,4.15,37.02,8.0,37.02,0.18,0.29
+With Increment (+sec),25-50% Clock,811,8624,57.16,12.0,159.0,10.64,3.83,49.52,17.0,31.59,0.38,0.49
+With Increment (+sec),50%+ Clock,2465,114161,47.0,12.0,124.0,8.02,2.91,18.24,0.0,15.04,0.92,0.95
